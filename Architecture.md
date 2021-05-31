@@ -45,6 +45,10 @@ fn ping(res: &mut Resources<impl RP>) {
 
 ---
 
+## OpenAPI
+
+OpenAPI is used to describe the REST-ish API. It is being designed in tandem with the command line application.
+
 ## Error handling
 
 For the most part, [`anyhow`](https://docs.rs/anyhow/1.0.40/anyhow/) is used for user-facing error handling. If an error occurs somewhere, it is passed up to the UI and to `main`, where it will be printed, and execution will stop.
@@ -55,4 +59,4 @@ Panics should never occur in any (reasonable) circumstance. I have disabled pani
 
 ## End-to-end tests
 
-This requires more planning, but end-to-end tests can be written either against `Ui` and terminal interaction, or service methods directly. The REST API can be defined with OpenAPI, for which there exists test infrastructure.
+End-to-end/integration tests work by running the binary itself, connected to a testing server.
