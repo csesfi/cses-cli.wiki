@@ -1,0 +1,19 @@
+# Testing
+
+The program has been tested using both unit tests and integration tests. The general rule during the project is to keep the test coverage percentage above 80 % and to make sure all main aspects of the program's features have integration tests.
+
+## Running the tests locally
+
+If you have cloned the project from its [repository](https://github.com/H4m5t3r/cses-cli) you can run the tests with the following commands:
+
+- `$ cargo test`: Runs all the tests.
+
+- `$ cargo test *name*`: Runs a specific test.
+
+- `$ cargo test integration`: Runs the integration tests.
+
+- `$ cargo test --bins`: Runs the tests excluding the integration tests.
+
+- `$ cargo test integration -- --nocapture`: Runs the integration tests and shows output from the test server.
+
+More info about the integration tests can be found [here](https://github.com/H4m5t3r/cses-cli/pull/12#issue-655090762).
