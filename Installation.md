@@ -8,6 +8,7 @@ You can download the latest binary / executable for your operating system from t
 2. Move the binary to the correct location and give it the correct permissions.  
    **With sudo access (for all users):**  
    ```
+   $ sudo mkdir -p /usr/local/bin
    $ sudo mv cses-cli /usr/local/bin/
    $ sudo chmod 755 /usr/local/bin/cses-cli
    ```
@@ -18,10 +19,10 @@ You can download the latest binary / executable for your operating system from t
    $ chmod +x ~/.local/bin/cses-cli
    ```
 
-3. Add the installation directory to the path (without sudo only)  
+3. Add the installation directory to the path **(without sudo only)**  
    Add the line `PATH=$PATH:~/.local/bin` to the end of your `~/.bashrc`, `~/.zshrc` (default on macOS) or similar file.
 
-4. Allow apps from anywhere (macOS only, sometimes)  
+4. Allow apps from anywhere **(macOS only, sometimes)**  
    On macOS software from unidentified developers may be prevented from opening.  
    In this case you may need to disable the gatekeeper:  
    `$ sudo spctl --master-disable`  
