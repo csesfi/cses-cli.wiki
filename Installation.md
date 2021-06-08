@@ -12,9 +12,11 @@ You can download the latest binary / executable for your operating system from t
    $ sudo chmod 755 /usr/local/bin/cses-cli
    ```
    **Without sudo access (for current user only):**  
-   `$ mv cses-cli ~/.local/bin/`  
-   (You may need to create the folder first with `$ mkdir ~/.local/bin` and possibly even `$ mkdir ~/.local` before that)  
-   `$ chmod +x ~/.local/bin/cses-cli`  
+   ```
+   $ mkdir -p ~/.local/bin
+   $ mv cses-cli ~/.local/bin/
+   $ chmod +x ~/.local/bin/cses-cli
+   ```
 
 3. Add the installation directory to the path (without sudo only)  
    Add the line `PATH=$PATH:~/.local/bin` to the end of your `~/.bashrc`, `~/.zshrc` (default on macOS) or similar file.
