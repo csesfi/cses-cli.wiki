@@ -22,27 +22,40 @@ You can download the latest binary / executable for your operating system from t
 3. Add the installation directory to the path **(without sudo only)**  
    Add the line `PATH=$PATH:~/.local/bin` to the end of your `~/.bashrc`, `~/.zshrc` (default on macOS) or similar file.
 
-4. Allow apps from anywhere **(macOS only, sometimes)**  
-   On macOS software from unidentified developers may be prevented from opening.  
-   In this case you may need to disable the gatekeeper:  
-   `$ sudo spctl --master-disable`  
-   Now go to *System Preferences* -> *Security & Privacy* and under *Allow apps downloaded from:* select the option *Anywhere*.
-
 You should now be able to use the command `cses-cli` on your command line (you probably need to reload the command line first).
+
+### Known problems
+
+**Problem:** "macOS cannot verify that this app is free from malware."  
+**Solution:** Go to *System Preferences* -> *Security & Privacy* and click on *Allow Anyway*.  
+You may also disable the gatekeeper completely:  
+`$ sudo spctl --master-disable`  
+Now go to *System Preferences* -> *Security & Privacy* and under *Allow apps downloaded from:* select the option *Anywhere*.
 
 ---
 
 ## Windows
 1. Download (or build) the latest executable and rename it as `cses-cli.exe`  
 
-2. Create the folder `C:\Program Files\cses-cli\` and put the file `cses-cli.exe` inside.  
-   The path of the file should now be `C:\Program Files\cses-cli\cses-cli.exe`.
+2. Move the executable to the correct location and add it to the Path.  
 
-3. Add the utility to your path through the Command Prompt or the PowerShell with the `setx` command.  
+   **With administrator permissions:**  
+   - Create the folder `C:\Program Files\cses-cli\` and put the file `cses-cli.exe` inside. The path of the file should now be `C:\Program Files\cses-cli\cses-cli.exe`.  
+   - Open the Command Prompt or the PowerShell and type the following command:  
    `> setx Path "%Path%;C:\Program Files\cses-cli`  
-   (Open the cmd or the shell as Administrator if you want to enable the command `cses-cli` for all users.)
+   **Note:** The command will only be available on all users if this command is run in an administrator shell.
 
-   You can also edit the Path from *Settings* > *System* > *About* > *Advanced system settings* > *Environment Variables...*  
+   **Without administrator permissions:**
+   - Create the folder `C:\Users\<Username>\AppData\Local\cses-cli` and put the file `cses-cli.exe` inside. The path of the file should now be `C:\Users\<Username>\AppData\Local\cses-cli\cses-cli.exe`.
+   - Open the Command Prompt or the PowerShell and run the command:  
+   `> setx Path "%Path%;%LocalAppData%\cses-cli`
+
+   **Note:** You can also edit the Path from *Settings* > *System* > *About* > *Advanced system settings* > *Environment Variables...*  
    *User variables* changes the path only for the **current user** and *System Variables* changes the path for **all users** on the computer.
 
 You should now be able to use the command `cses-cli` in the Command Promt or the PowerShell after reopening it.
+
+### Known problems
+
+**Problem:** System Error: VCRUNTIME140.dll was not found.  
+**Solution:** Download and install the latest Visual C++ Redistributable from Microsoft's [website](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0). (This unfortunately requires administrator permissions.)
