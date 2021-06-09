@@ -21,4 +21,4 @@ All the program's features are run with separate commands. Every command should 
     **Optional arguments**
     - `-t *task id*`: The task's id. If it is not used the server will try to identify the task based on the submitted file's name.
     - `-l *language*`: The programming language used. If it is not used the server will try to identify the task based on the submitted file's file extension.
-    - `-o *option*`: Additional option for the programming used.
+    - `-o *option*`: Additional option for the programming language used.
