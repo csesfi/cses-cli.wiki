@@ -2,7 +2,7 @@ The program has been tested using both unit tests and integration tests. The gen
 
 ## Running the tests locally
 
-If you have cloned the project from its [repository](https://github.com/H4m5t3r/cses-cli) you can run the tests with the following commands:
+If you clone the project from its [repository](https://github.com/H4m5t3r/cses-cli) with `$ git clone https://github.com/H4m5t3r/cses-cli *directory*`, where `*directory*` is the name of the directory you want to clone the project to, you can run the tests with the following commands:
 
 - `$ cargo test`: Runs all the tests.
 
