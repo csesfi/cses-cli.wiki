@@ -1,5 +1,3 @@
-# Testing
-
 The program has been tested using both unit tests and integration tests. The general rule during the project is to keep the test coverage percentage above 80 % and to make sure all main aspects of the program's features have integration tests.
 
 ## Running the tests locally

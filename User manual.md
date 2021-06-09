@@ -1,5 +1,3 @@
-# User manual
-
 ## Running the program
 
 Download the latest release from the project's [repository](https://github.com/H4m5t3r/cses-cli/releases).
