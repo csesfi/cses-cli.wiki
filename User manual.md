@@ -12,13 +12,19 @@ All the program's features are run with separate commands. Every command should 
 
 - `$ ./cses-cli logout`: The user is logged out if they're logged in.
 
-- `$ ./cses-cli submit *file* -c *course id* -t *task id* -l *language* -o *language option*`: Submits a file from the current directory to cses.fi. The parameters can be given in any order.
+- `$ ./cses-cli status`: Informs the user of whether they're logged in or not.
+
+- `$ ./cses-cli courses`: Fetches and displays available courses, their course ID and description. Some courses may be hidden from users who are not logged in.
+
+- `$ ./cses-cli course <course ID>`: Lists the content of the specified course. This includes general links and available tasks. The tasks' status (pass/fail/none) based on previous submissions is displayed if the user is logged in. Otherwise it is just displayed as none.
+
+- `$ ./cses-cli submit <file> -c <course id> -t <task id> -l <language> -o <language option>`: Submits a file from the current directory to cses.fi. The parameters can be given in any order.
 
     **Required arguments**
-    - `*file:*` This parameter is used to determine what fie in the current directory should be submitted.
-    - `-c: *course id*` The name of the course.
+    - `<file:>` This parameter is used to determine what fie in the current directory should be submitted.
+    - `-c: <course id>` The name of the course.
 
     **Optional arguments**
-    - `-t *task id*`: The task's id. If it is not used the server will try to identify the task based on the submitted file's name.
-    - `-l *language*`: The programming language used. If it is not used the server will try to identify the task based on the submitted file's file extension.
-    - `-o *option*`: Additional option for the programming language used.
+    - `-t <task id>`: The task's ID. If it is not used the server will try to identify the task based on the submitted file's name.
+    - `-l <language>`: The programming language used. If it is not used the server will try to identify the task based on the submitted file's file extension.
+    - `-o <option>`: Additional option for the programming language used.
