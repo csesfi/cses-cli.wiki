@@ -1,4 +1,4 @@
-The program has been tested using both unit tests and integration tests. The general rule during the project is to keep the test coverage percentage above 80 % and to make sure all main aspects of the program's features have integration tests.
+The program has been tested using both unit tests and integration tests. The integration tests use a test server created with Python. The test server's code can also be found in the project's repository in [/api/mock_server/](https://github.com/H4m5t3r/cses-cli/tree/main/api/mock_server). The general rule during the project is to keep the test coverage percentage above 80 % and to make sure all main aspects of the program's features have integration tests.
 
 ## Running the tests locally
 
