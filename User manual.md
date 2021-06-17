@@ -4,7 +4,7 @@ Download the latest release from the project's [repository](https://github.com/H
 
 ### Available commands
 
-All the program's features are run with separate commands. Every command should start with `./*name of the file*` followed by a blank space and the parameters for each feature. In the following examples `cses-cli` is the name of the file. If you have installed the program on your system you should use `cses-cli` instead of `./cses-cli`.
+All the program's features are run with separate commands. Every command should start with `./<name of the file>` followed by a blank space and the parameters for each feature. In the following examples `cses-cli` is the name of the file. If you have installed the program on your system you should use `cses-cli` instead of `./cses-cli`.
 
 - `$ ./cses-cli help`: Lists all the available commands and additional options.
 
@@ -21,7 +21,7 @@ All the program's features are run with separate commands. Every command should 
 - `$ ./cses-cli submit <file> -c <course id> -t <task id> -l <language> -o <language option>`: Submits a file from the current directory to cses.fi. The parameters can be given in any order.
 
     **Required arguments**
-    - `<file:>` This parameter is used to determine what fie in the current directory should be submitted.
+    - `<file>` This parameter is used to determine what fie in the current directory should be submitted.
     - `-c: <course id>` The name of the course.
 
     **Optional arguments**
