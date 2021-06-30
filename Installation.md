@@ -1,4 +1,4 @@
-You can download the latest binary / executable for your operating system from the project's [repository](https://github.com/cses/cses-cli/releases/latest).  
+You can download the latest binary / executable for your operating system from the project's [repository](https://github.com/csesfi/cses-cli/releases/latest).  
 
 ## Linux and macOS
 
