@@ -1,6 +1,6 @@
 ## Running the program
 
-Download the latest release from the project's [repository](https://github.com/H4m5t3r/cses-cli/releases). The file can be run from the directory it is in, but if you want to install the program as a part of your system and be able to use it anywhere you can check out the [installation guide](https://github.com/H4m5t3r/cses-cli/wiki/Installation).
+Download the latest release from the project's [repository](https://github.com/csesfi/cses-cli/releases/latest). The file can be run from the directory it is in, but if you want to install the program as a part of your system and be able to use it anywhere you can check out the [installation guide](https://github.com/csesfi/cses-cli/wiki/Installation).
 
 ### Available commands
 
