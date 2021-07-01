@@ -49,7 +49,7 @@ $ ./cses-cli courses
 ```
 
 **Description**:  
-Fetches and displays available courses, their course ID and **Description**. Some courses may be hidden from users who are not logged in.
+Fetches and displays available courses, their course ID and description. Some courses may be hidden from users who are not logged in.
 
 ### list
 ```
