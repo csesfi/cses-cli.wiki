@@ -18,6 +18,8 @@ Description:
 
 Lists all the available commands and additional options.
 
+**login**
+
 ```
 $ ./cses-cli login
 ```
