@@ -18,7 +18,9 @@ Description:
 
 Lists all the available commands and additional options.
 
-```$ ./cses-cli login```
+```
+$ ./cses-cli login
+```
 
 Description:
 
