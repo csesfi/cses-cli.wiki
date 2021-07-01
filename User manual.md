@@ -8,7 +8,15 @@ Download the latest release from the project's [repository](https://github.com/H
 
 All the program's features are run with separate commands. Every command should start with `./<name of the file>` followed by a blank space and the parameters for each feature. In the following examples `cses-cli` is the name of the file. If you have installed the program on your system you should use `cses-cli` instead of `./cses-cli`.
 
-- `$ ./cses-cli help`: Lists all the available commands and additional options.
+**help**
+
+Usage:
+
+`$ ./cses-cli help`
+
+Description:
+
+Lists all the available commands and additional options.
 - `$ ./cses-cli login`: Lets the user log in with their CSES, MOOC or Putka account. The user is given a login link which they can use to log in through a browser of their choice. If a user is already logged in they are asked if they want to overwrite the current login. Login tokens used during sessions are always saved to the same directory on the user's system, so multiple instances of the program can be run from different directories without having to log in again.
 - `$ ./cses-cli logout`: The user is logged out if they're logged in.
 - `$ ./cses-cli status`: Informs the user of whether they're logged in or not.
