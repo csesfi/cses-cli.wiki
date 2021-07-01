@@ -17,7 +17,12 @@ Usage:
 Description:
 
 Lists all the available commands and additional options.
-- `$ ./cses-cli login`: Lets the user log in with their CSES, MOOC or Putka account. The user is given a login link which they can use to log in through a browser of their choice. If a user is already logged in they are asked if they want to overwrite the current login. Login tokens used during sessions are always saved to the same directory on the user's system, so multiple instances of the program can be run from different directories without having to log in again.
+
+```$ ./cses-cli login```
+
+Description:
+
+Lets the user log in with their CSES, MOOC or Putka account. The user is given a login link which they can use to log in through a browser of their choice. If a user is already logged in they are asked if they want to overwrite the current login. Login tokens used during sessions are always saved to the same directory on the user's system, so multiple instances of the program can be run from different directories without having to log in again.
 - `$ ./cses-cli logout`: The user is logged out if they're logged in.
 - `$ ./cses-cli status`: Informs the user of whether they're logged in or not.
 - `$ ./cses-cli courses`: Fetches and displays available courses, their course ID and description. Some courses may be hidden from users who are not logged in.
