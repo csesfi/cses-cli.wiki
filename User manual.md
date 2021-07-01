@@ -12,43 +12,57 @@ All the program's features are run with separate commands. Every command should 
 
 Usage:
 
-`$ ./cses-cli help`
+```
+$ ./cses-cli help
+```
 
 Description:  
 Lists all the available commands and additional options.
 
 ### login  
-```$ ./cses-cli login```
+```
+$ ./cses-cli login
+```
 
 Description:  
 Lets the user log in with their CSES, MOOC or Putka account. The user is given a login link which they can use to log in through a browser of their choice. If a user is already logged in they are asked if they want to overwrite the current login. Login tokens used during sessions are always saved to the same directory on the user's system, so multiple instances of the program can be run from different directories without having to log in again.
 
 ### logout  
-```$ ./cses-cli logout```
+```
+$ ./cses-cli logout
+```
 
 Description:  
 The user is logged out if they're logged in.
 
 ### status  
-```$ ./cses-cli status```
+```
+$ ./cses-cli status
+```
 
 Description:  
 Informs the user of whether they're logged in or not.
 
 ### courses
-```$ ./cses-cli courses```
+```
+$ ./cses-cli courses
+```
 
 Description:  
 Fetches and displays available courses, their course ID and description. Some courses may be hidden from users who are not logged in.
 
 ### list
-```$ ./cses-cli list -c <course/contest ID>```
+```
+$ ./cses-cli list -c <course/contest ID>
+```
 
 Description:  
 Lists the content of the specified course/contest. This includes general links and available tasks. The tasks' status (pass/fail/none) based on previous submissions is displayed if the user is logged in. Otherwise it is just displayed as none.
 
 ### submit  
-```$ ./cses-cli submit <file> -c <course/contest ID> -t <task ID> -l <language> -o <language option>```
+```
+$ ./cses-cli submit <file> -c <course/contest ID> -t <task ID> -l <language> -o <language option>
+```
 
 Description:  
 Submits a file from the current directory to cses.fi. The parameters can be given in any order.  
@@ -61,7 +75,9 @@ Submits a file from the current directory to cses.fi. The parameters can be give
     - `-o <option>`: Additional option for the programming language used (e.g. C++11 or C++17 if C++ is used).
 
 ### submissions
-```$ ./cses-cli submissions -c <course/contest ID> -t <task ID>`  
+```
+$ ./cses-cli submissions -c <course/contest ID> -t <task ID>
+```
 
 Description:  
 Lists previous submissions to a task in the specified course/contest. The parameters can be given in any order.  
@@ -71,7 +87,9 @@ Lists previous submissions to a task in the specified course/contest. The parame
     - `-c: <course/contest ID>`: The ID of the course/contest.
 
 ### submission
-```$ ./cses-cli submission -c <course/contest ID> <submission ID>```
+```
+$ ./cses-cli submission -c <course/contest ID> <submission ID>
+```
 
 Description:  
 Displays info about the specified submission to a task.
@@ -83,7 +101,9 @@ Displays info about the specified submission to a task.
     - `-c: <course/contest ID>`: The ID of the course/contest.
 
 ### template
-```$ ./cses-cli template -c <course/contest ID> -f <file> -t <task ID> -l <language>```
+```
+$ ./cses-cli template -c <course/contest ID> -f <file> -t <task ID> -l <language>
+```
 
 Description:  
 Downloads a code template for a task to the current directory. The server will decide what kind of template is downloaded based on the given parameters.
@@ -94,13 +114,15 @@ Downloads a code template for a task to the current directory. The server will d
     - `-t: <task ID>`: The task's ID
     - `-l: <language>`: The programming language that the template should be written in.
 
-**Examples**
+**Examples of usage**
 
         $ ./cses-cli template -c tira21k -t 2244 -l Python3  
         $ ./cses-cli template -f onechar.py
 
 ### view
-```$ ./cses-cli view -c <course/contest ID> -t <task ID>```
+```
+$ ./cses-cli view -c <course/contest ID> -t <task ID>
+```
 
 Description:  
 Displays the statement of a task.
@@ -112,7 +134,9 @@ Displays the statement of a task.
     - `-c: <course/contest ID>`: The ID of the course/contest.
 
 ### examples
-```$ ./cses-cli examples -c <course/contest ID> -t <task ID> <directory>```
+```
+$ ./cses-cli examples -c <course/contest ID> -t <task ID> <directory>
+```
 
 Description:  
 Downloads example inputs and outputs for a task.
