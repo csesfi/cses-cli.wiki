@@ -16,7 +16,7 @@ Usage:
 $ ./cses-cli help
 ```
 
-Description:  
+**Description:**  
 Lists all the available commands and additional options.
 
 ### login  
