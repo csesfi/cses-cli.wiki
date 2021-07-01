@@ -34,13 +34,13 @@ Lets the user log in with their CSES, MOOC or Putka account. The user is given a
 - `$ ./cses-cli submit <file> -c <course/contest ID> -t <task ID> -l <language> -o <language option>`: Submits a file from the current directory to cses.fi. The parameters can be given in any order.
 
     **Required arguments**
-    - `<file>` This parameter is used to determine what fie in the current directory should be submitted.
+    - `<file>`: This parameter is used to determine what file in the current directory should be submitted.
 
     **Optional arguments**
-    - `-c: <course/contest ID>` The ID of the course/contest.
-    - `-t <task ID>`: The task's ID. If it is not used the server will try to identify the task based on the submitted file's name.
+    - `-c <course/contest ID>`: The ID of the course/contest.
+    - `-t <task ID>`: The task's ID. If it is not given the server will try to identify the task based on the submitted file's name.
     - `-l <language>`: The programming language used. If it is not used the server will try to identify the task based on the submitted file's file extension.
-    - `-o <option>`: Additional option for the programming language used.
+    - `-o <option>`: Additional option for the programming language used (e.g. C++11 or C++17 if C++ is used).
 - `$ ./cses-cli submissions -c <course/contest ID> -t <task ID>`: Lists previous submissions to a task in the specified course/contest. The parameters can be given in any order.
 
     **Required arguments**
