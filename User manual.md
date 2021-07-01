@@ -16,7 +16,7 @@ Usage:
 $ ./cses-cli help
 ```
 
-**Description:**  
+**Description**:  
 Lists all the available commands and additional options.
 
 ### login  
@@ -24,7 +24,7 @@ Lists all the available commands and additional options.
 $ ./cses-cli login
 ```
 
-Description:  
+**Description**:    
 Lets the user log in with their CSES, MOOC or Putka account. The user is given a login link which they can use to log in through a browser of their choice. If a user is already logged in they are asked if they want to overwrite the current login. Login tokens used during sessions are always saved to the same directory on the user's system, so multiple instances of the program can be run from different directories without having to log in again.
 
 ### logout  
@@ -32,7 +32,7 @@ Lets the user log in with their CSES, MOOC or Putka account. The user is given a
 $ ./cses-cli logout
 ```
 
-Description:  
+**Description**:  
 The user is logged out if they're logged in.
 
 ### status  
@@ -40,7 +40,7 @@ The user is logged out if they're logged in.
 $ ./cses-cli status
 ```
 
-Description:  
+**Description**:  
 Informs the user of whether they're logged in or not.
 
 ### courses
@@ -48,15 +48,15 @@ Informs the user of whether they're logged in or not.
 $ ./cses-cli courses
 ```
 
-Description:  
-Fetches and displays available courses, their course ID and description. Some courses may be hidden from users who are not logged in.
+**Description**:  
+Fetches and displays available courses, their course ID and **Description**. Some courses may be hidden from users who are not logged in.
 
 ### list
 ```
 $ ./cses-cli list -c <course/contest ID>
 ```
 
-Description:  
+**Description**:  
 Lists the content of the specified course/contest. This includes general links and available tasks. The tasks' status (pass/fail/none) based on previous submissions is displayed if the user is logged in. Otherwise it is just displayed as none.
 
 ### submit  
@@ -64,7 +64,7 @@ Lists the content of the specified course/contest. This includes general links a
 $ ./cses-cli submit <file> -c <course/contest ID> -t <task ID> -l <language> -o <language option>
 ```
 
-Description:  
+**Description**:  
 Submits a file from the current directory to cses.fi. The parameters can be given in any order.  
 - **Required arguments**  
     - `<file>`: This parameter is used to determine what file in the current directory should be submitted.  
@@ -79,7 +79,7 @@ Submits a file from the current directory to cses.fi. The parameters can be give
 $ ./cses-cli submissions -c <course/contest ID> -t <task ID>
 ```
 
-Description:  
+**Description**:  
 Lists previous submissions to a task in the specified course/contest. The parameters can be given in any order.  
 - **Required arguments**
     - `-t <task id>`: The task's ID.
@@ -91,7 +91,7 @@ Lists previous submissions to a task in the specified course/contest. The parame
 $ ./cses-cli submission -c <course/contest ID> <submission ID>
 ```
 
-Description:  
+**Description**:  
 Displays info about the specified submission to a task.
 
 - **Required arguments**
@@ -105,7 +105,7 @@ Displays info about the specified submission to a task.
 $ ./cses-cli template -c <course/contest ID> -f <file> -t <task ID> -l <language>
 ```
 
-Description:  
+**Description**:  
 Downloads a code template for a task to the current directory. The server will decide what kind of template is downloaded based on the given parameters.
 
 - **Optional arguments**
@@ -124,7 +124,7 @@ Downloads a code template for a task to the current directory. The server will d
 $ ./cses-cli view -c <course/contest ID> -t <task ID>
 ```
 
-Description:  
+**Description**:  
 Displays the statement of a task.
 
 - **Required arguments**
@@ -138,7 +138,7 @@ Displays the statement of a task.
 $ ./cses-cli examples -c <course/contest ID> -t <task ID> <directory>
 ```
 
-Description:  
+**Description**:  
 Downloads example inputs and outputs for a task.
 
 - **Required arguments**
