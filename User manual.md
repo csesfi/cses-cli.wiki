@@ -115,9 +115,10 @@ Downloads a code template for a task to the current directory. The server will d
     - `-l: <language>`: The programming language that the template should be written in.
 
 **Examples of usage**
-
-        $ ./cses-cli template -c tira21k -t 2244 -l Python3  
-        $ ./cses-cli template -f onechar.py
+```
+$ ./cses-cli template -c tira21k -t 2244 -l Python3  
+$ ./cses-cli template -f onechar.py
+```
 
 ### view
 ```
