@@ -65,7 +65,7 @@ $ ./cses-cli submit <file> -c <course/contest ID> -t <task ID> -l <language> -o 
 Submits a file from the current directory to cses.fi. The parameters can be given in any order.  
 - **Required arguments**  
     - `<file>`: This parameter is used to determine what file in the current directory should be submitted.  
-- **Optional arguments**  
+- **Optional arguments**
     - `-c <course/contest ID>`: The ID of the course/contest.  
     - `-t <task ID>`: The task's ID. If it is not given the server will try to identify the task based on the submitted file's name.
     - `-l <language>`: The programming language used. If it is not used the server will try to identify the task based on the submitted file's file extension.
@@ -138,8 +138,7 @@ $ ./cses-cli examples -c <course/contest ID> -t <task ID> <directory>
 Downloads example inputs and outputs for a task.
 
 - **Required arguments**
-    - `-t: <task ID>`: The task's ID.
-
+    - `-t: <task ID>`: The task's ID.  
 - **Optional arguments**
     - `-c: <course/contest ID>`: The ID of the course/contest.
     - `<directory>`: The directory where the downloaded examples should be saved. If this parameter is not given the examples are saved in the current directory.
