@@ -9,9 +9,6 @@ Download the latest release from the project's [repository](https://github.com/H
 All the program's features are run with separate commands. Every command should start with `./<name of the file>` followed by a blank space and the parameters for each feature. In the following examples `cses-cli` is the name of the file. If you have installed the program on your system you should use `cses-cli` instead of `./cses-cli`.
 
 ### help
-
-Usage:
-
 ```
 $ ./cses-cli help
 ```
@@ -64,7 +61,7 @@ Lists the content of the specified course/contest. This includes general links a
 $ ./cses-cli submit <file> -c <course/contest ID> -t <task ID> -l <language> -o <language option>
 ```
 
-**Description**:  
+**Description**:
 Submits a file from the current directory to cses.fi. The parameters can be given in any order.  
 - **Required arguments**  
     - `<file>`: This parameter is used to determine what file in the current directory should be submitted.  
@@ -82,7 +79,7 @@ $ ./cses-cli submissions -c <course/contest ID> -t <task ID>
 **Description**:  
 Lists previous submissions to a task in the specified course/contest. The parameters can be given in any order.  
 - **Required arguments**
-    - `-t <task id>`: The task's ID.
+    - `-t <task id>`: The task's ID.  
 - **Optional arguments**
     - `-c: <course/contest ID>`: The ID of the course/contest.
 
@@ -95,8 +92,7 @@ $ ./cses-cli submission -c <course/contest ID> <submission ID>
 Displays info about the specified submission to a task.
 
 - **Required arguments**
-    - `<submission id>`: The submission's ID.
-
+    - `<submission id>`: The submission's ID  
 - **Optional arguments**
     - `-c: <course/contest ID>`: The ID of the course/contest.
 
@@ -129,8 +125,7 @@ $ ./cses-cli view -c <course/contest ID> -t <task ID>
 Displays the statement of a task.
 
 - **Required arguments**
-    - `-t: <task ID>`: The task's ID.
-
+    - `-t: <task ID>`: The task's ID.  
 - **Optional arguments**
     - `-c: <course/contest ID>`: The ID of the course/contest.
 
