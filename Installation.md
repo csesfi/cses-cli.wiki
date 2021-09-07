@@ -53,7 +53,7 @@ Now go to *System Preferences* -> *Security & Privacy* and under *Allow apps dow
    **Note:** You can also edit the Path from *Settings* > *System* > *About* > *Advanced system settings* > *Environment Variables...*  
    *User variables* changes the path only for the **current user** and *System Variables* changes the path for **all users** on the computer.
 
-You should now be able to use the command `cses-cli` in the Command Promt or the PowerShell after reopening it.
+You should now be able to use the command `cses-cli` in the Command Prompt or the PowerShell after reopening it.
 
 ### Known problems
 
