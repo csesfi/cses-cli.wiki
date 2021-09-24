@@ -2,7 +2,7 @@
 
 Download the latest release from the project's [repository](https://github.com/H4m5t3r/cses-cli/releases). The file can be run from the directory it is in, but if you want to install the program as a part of your system and be able to use it anywhere you can check out the [installation guide](https://github.com/H4m5t3r/cses-cli/wiki/Installation).
 
-**Note:** The course/contest ID parameter (-c) is remembered after it is used and does not need to be entered again unless a new course/contest needs to be specified.
+**Note:** The course/contest ID parameter (-c) is remembered after it is used and does not need to be entered again unless a new course/contest needs to be specified or you log out.
 
 ## Available commands
 
