@@ -1,4 +1,10 @@
-You can download the latest binary / executable for your operating system from the project's [repository](https://github.com/csesfi/cses-cli/releases/latest).  
+You can download the latest binary / executable for your operating system from the project's [releases page](https://github.com/csesfi/cses-cli/releases/latest). Further instructions below.
+
+Alternatively, if you have a recent [Rust toolchain](https://rustup.rs/) available, you can install through Cargo:
+
+```
+cargo install cses-cli
+```
 
 ## Linux and macOS
 
