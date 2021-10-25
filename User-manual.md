@@ -81,7 +81,7 @@ Lists previous submissions to a task in the specified course/contest. The parame
 - **Required arguments**
     - `-t <task id>`: The task's ID.  
 - **Optional arguments**
-    - `-c: <course/contest ID>`: The ID of the course/contest.
+    - `-c <course/contest ID>`: The ID of the course/contest.
 
 ### submission
 ```
@@ -94,26 +94,32 @@ Displays info about the specified submission to a task.
 - **Required arguments**
     - `<submission id>`: The submission's ID  
 - **Optional arguments**
-    - `-c: <course/contest ID>`: The ID of the course/contest.
+    - `-c <course/contest ID>`: The ID of the course/contest.
 
 ### template
 ```
-$ cses-cli template -c <course/contest ID> -f <file> -t <task ID> -l <language>
+$ cses-cli template -c <course/contest ID> -f <file> -t <task ID> -l <language> -s <section> --all
 ```
 
 **Description**:  
 Downloads a code template for a task to the current directory. The server will decide what kind of template is downloaded based on the given parameters.
 
+It is also possible to download multiple templates at once: a given section with `-s` or all with `--all`.
+
 - **Optional arguments**
-    - `-c: <course/contest ID>`: The ID of the course/contest.
-    - `-f: <file>`: The file's name.
-    - `-t: <task ID>`: The task's ID
-    - `-l: <language>`: The programming language that the template should be written in.
+    - `-c <course/contest ID>`: The ID of the course/contest.
+    - `-f <file>`: The file's name.
+    - `-t <task ID>`: The task's ID
+    - `-l <language>`: The programming language wanted for the template(s).
+    - `-s <section>`: Download all course/contest templates in the section with the given number, starting from 1.
+    - `--all`: Download all templates in the course or contest.
 
 **Examples of usage**
 ```
 $ cses-cli template -c tira21k -t 2244 -l Python3  
 $ cses-cli template -f onechar.py
+# Download all templates for Week 5 of Tira
+$ cses-cli template -c tira21k -s 5
 ```
 
 ### view
@@ -125,9 +131,9 @@ $ cses-cli view -c <course/contest ID> -t <task ID>
 Displays the statement of a task.
 
 - **Required arguments**
-    - `-t: <task ID>`: The task's ID.  
+    - `-t <task ID>`: The task's ID.  
 - **Optional arguments**
-    - `-c: <course/contest ID>`: The ID of the course/contest.
+    - `-c <course/contest ID>`: The ID of the course/contest.
 
 ### examples
 ```
@@ -138,7 +144,7 @@ $ cses-cli examples -c <course/contest ID> -t <task ID> <directory>
 Downloads example inputs and outputs for a task.
 
 - **Required arguments**
-    - `-t: <task ID>`: The task's ID.  
+    - `-t <task ID>`: The task's ID.  
 - **Optional arguments**
-    - `-c: <course/contest ID>`: The ID of the course/contest.
+    - `-c <course/contest ID>`: The ID of the course/contest.
     - `<directory>`: The directory where the downloaded examples should be saved. If this parameter is not given the examples are saved in the current directory.
