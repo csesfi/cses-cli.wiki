@@ -41,7 +41,7 @@ Now go to *System Preferences* -> *Security & Privacy* and under *Allow apps dow
 ---
 
 ## Windows
-1. Download (or build) the latest executable and rename it as `cses-cli.exe`  
+1. Download (or build) the latest executable. On the downloads page, it is named as `cses-cli-windows.exe`, but you can rename it manually to `cses-cli.exe` for easier use. The following steps assume it is renamed.
 
 2. Move the executable to the correct location and add it to the Path.  
 
